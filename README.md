@@ -4,6 +4,28 @@ A standalone family web app for building a Christmas playlist together. The host
 
 Each family self-hosts this on a laptop. Phones join over the same Wi-Fi. There is no shared public server.
 
+## Screenshots
+
+Host setup, including voter count, playlist length, and the veto rate:
+
+![Host setup screen](docs/screenshots/host-setup.png)
+
+Waiting room with the join QR code and voter list:
+
+![Waiting room with QR code](docs/screenshots/host-lobby.png)
+
+Host laptop while a song is playing. Names show keeps, skips, and vetos left. The skip-speed leaderboard sits along the bottom:
+
+![Host now playing with leaderboard](docs/screenshots/host-round.png)
+
+Phone vote screen with Keep and Skip:
+
+![Phone Keep and Skip screen](docs/screenshots/phone-vote.png)
+
+Congratulations screen after the playlist reaches the chosen length:
+
+![Congratulations screen](docs/screenshots/congratulations.png)
+
 ## What you need
 
 - A laptop on the same Wi-Fi as the phones
